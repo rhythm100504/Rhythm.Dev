@@ -1,0 +1,18 @@
+<svg width="900" height="44" viewBox="0 0 900 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mario Pixel Divider">
+  <!-- Brick track -->
+  <rect x="20" y="19" width="860" height="6" rx="3" fill="#B45309" opacity="0.45" />
+  <!-- Left & Right Coins -->
+  <ellipse cx="140" cy="22" rx="7" ry="10" fill="#FACC15" stroke="#854D0E" stroke-width="2" />
+  <ellipse cx="260" cy="22" rx="7" ry="10" fill="#FACC15" stroke="#854D0E" stroke-width="2" />
+  <ellipse cx="640" cy="22" rx="7" ry="10" fill="#FACC15" stroke="#854D0E" stroke-width="2" />
+  <ellipse cx="760" cy="22" rx="7" ry="10" fill="#FACC15" stroke="#854D0E" stroke-width="2" />
+  <!-- Question Block & Warp Pipe Centerpiece -->
+  <rect x="382" y="9" width="26" height="26" rx="3" fill="#FACC15" stroke="#713F12" stroke-width="2.5" />
+  <text x="395" y="28" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#713F12">?</text>
+
+  <rect x="434" y="12" width="32" height="24" rx="3" fill="#22C55E" stroke="#14532D" stroke-width="2.5" />
+  <rect x="429" y="8" width="42" height="9" rx="2" fill="#4ADE80" stroke="#14532D" stroke-width="2.5" />
+
+  <rect x="492" y="9" width="26" height="26" rx="3" fill="#FACC15" stroke="#713F12" stroke-width="2.5" />
+  <text x="505" y="28" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#713F12">?</text>
+</svg>

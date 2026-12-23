@@ -1,0 +1,31 @@
+<svg width="900" height="170" viewBox="0 0 900 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mario Developer World Map: Worlds 1 to 4">
+  <rect width="900" height="170" rx="14" fill="#0B132B" stroke="#1E293B" stroke-width="2" />
+
+  <!-- Pathway -->
+  <path d="M95 88 C 190 42, 230 132, 315 88 C 400 44, 445 130, 535 88 C 625 46, 675 130, 775 88" stroke="#FACC15" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" />
+
+  <!-- World 1: Frontend -->
+  <circle cx="95" cy="88" r="26" fill="#E52521" stroke="#FCA5A5" stroke-width="3" />
+  <text x="95" y="93" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#FFFFFF">W1</text>
+  <text x="95" y="138" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">World 1: Frontend</text>
+
+  <!-- World 2: Backend -->
+  <circle cx="315" cy="88" r="26" fill="#22C55E" stroke="#86EFAC" stroke-width="3" />
+  <text x="315" y="93" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#052E16">W2</text>
+  <text x="315" y="138" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">World 2: Backend</text>
+
+  <!-- World 3: Full Stack -->
+  <circle cx="535" cy="88" r="26" fill="#3B82F6" stroke="#93C5FD" stroke-width="3" />
+  <text x="535" y="93" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#FFFFFF">W3</text>
+  <text x="535" y="138" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">World 3: Full Stack</text>
+
+  <!-- World 4: Mobile -->
+  <circle cx="775" cy="88" r="26" fill="#FACC15" stroke="#FEF08A" stroke-width="3" />
+  <text x="775" y="93" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#713F12">W4</text>
+  <text x="775" y="138" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">World 4: Mobile</text>
+
+  <!-- Top Header -->
+  <text x="450" y="28" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" letter-spacing="2" fill="#94A3B8">
+    OVERWORLD QUEST MAP · LEVELING UP ONE COMMIT AT A TIME
+  </text>
+</svg>
